@@ -208,5 +208,27 @@
     "verdict": "approved",
     "answer": "Owner approved archive of 018 on 2026-11-17",
     "resolved_at": "2026-11-17T01:00:15.510Z"
+  },
+  {
+    "n": 21,
+    "asked_at": "2026-12-14T07:22:58.581Z",
+    "task": "020-spec-ctx-0-7",
+    "text": "plan ready for 020-spec-ctx-0-7. Approve to start the tasks?",
+    "status": "resolved",
+    "stage": "plan",
+    "verdict": "approved",
+    "answer": "Owner approved plan 020 on 2026-12-14",
+    "resolved_at": "2026-12-14T07:25:56.720Z"
+  },
+  {
+    "n": 22,
+    "asked_at": "2026-12-14T07:26:53.092Z",
+    "task": "020-spec-ctx-0-7",
+    "text": "archive 020-spec-ctx-0-7?",
+    "status": "resolved",
+    "stage": "archive",
+    "verdict": "approved",
+    "answer": "Owner approved archive of 020 on 2026-12-14 (finish and merge all PRs)",
+    "resolved_at": "2026-12-14T07:27:02.181Z"
   }
 ]
