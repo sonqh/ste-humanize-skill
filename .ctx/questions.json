@@ -208,5 +208,13 @@
     "verdict": "approved",
     "answer": "Owner approved archive of 018 on 2026-11-17",
     "resolved_at": "2026-11-17T01:00:15.510Z"
+  },
+  {
+    "n": 21,
+    "asked_at": "2026-12-14T07:19:04.145Z",
+    "task": "019-warm-formal-register",
+    "text": "plan ready for 019-warm-formal-register. Approve to start the tasks?",
+    "status": "open",
+    "stage": "plan"
   }
 ]
