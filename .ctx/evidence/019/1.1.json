@@ -1,0 +1,27 @@
+{
+  "at": "2026-12-14T07:30:39.348Z",
+  "diff": [],
+  "files": {
+    "references/messages.md": "71d39cd4c56e768f15ea8b79dc40525fb2e2acddcade83c0076611a478dcd61b",
+    "scripts/lint.py": "dee371b8326d61def16dad05103b28ac39521dd9763dc11d9793288697a91cd2",
+    "tests/test_skill_contract.py": "3809459d50514abcf54ef55745ff40589de7c1e7d616e4f8342a725d4987a022"
+  },
+  "kind": "command",
+  "reopens": [
+    {
+      "at": "2026-12-14T07:30:38.070Z",
+      "reason": "stale evidence after 019/2.1 and 019/3.1"
+    }
+  ],
+  "reqs": [
+    "REQ-SKILL-022"
+  ],
+  "task": "019/1.1",
+  "tool_version": "0.7.3",
+  "verify": {
+    "command": "python3 -m unittest tests.test_skill_contract -v && python3 scripts/lint.py --baseline 4 references/messages.md",
+    "exit": 0,
+    "stderr_tail": "SCN-SKILL-004-3 ... ok\ntest_output_format (tests.test_skill_contract.SkillContractTests.test_output_format)\nSCN-SKILL-003-1 ... ok\ntest_precedence_order (tests.test_skill_contract.SkillContractTests.test_precedence_order)\nSCN-SKILL-002-1 ... ok\ntest_readme_lints_clean (tests.test_skill_contract.SkillContractTests.test_readme_lints_clean)\nSCN-SKILL-004-2 ... ok\ntest_two_modes (tests.test_skill_contract.SkillContractTests.test_two_modes)\nSCN-SKILL-001-1 ... ok\ntest_word_cap (tests.test_skill_contract.SkillContractTests.test_word_cap)\nSCN-SKILL-004-1 ... ok\ntest_header_and_names (tests.test_skill_contract.TwoTasksTest.test_header_and_names) ... ok\ntest_limits_of_a_write (tests.test_skill_contract.TwoTasksTest.test_limits_of_a_write) ... ok\ntest_rewrite_keeps_source (tests.test_skill_contract.TwoTasksTest.test_rewrite_keeps_source) ... ok\n\n----------------------------------------------------------------------\nRan 62 tests in 0.415s\n\nOK\n4 hard finding(s), baseline 4",
+    "stdout_sha256": "2565e30e1d624a92d6bd1e902e2633c5d14b747ef11a752072033f3ff647b770"
+  }
+}

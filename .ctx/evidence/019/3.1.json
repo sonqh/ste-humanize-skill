@@ -1,0 +1,33 @@
+{
+  "at": "2026-12-14T07:30:47.744Z",
+  "bundle_chars": 7985,
+  "diff": [
+    ".claude-plugin/plugin.json",
+    "README.md",
+    "SKILL.md",
+    "docs/releases/v0.12.0.md",
+    "docs/verification/019.md"
+  ],
+  "files": {
+    ".claude-plugin/plugin.json": "18032f71e44edf7c6cef2527c764ba90455714397017de102ad0ca2493d9a9bb",
+    "README.md": "632330ee2741176debfad71d99de0baa5db46ccfc0c38883368363d03fb25a9d",
+    "SKILL.md": "b705609dc989188eae76f76a16a824fc0acfa43dd28817837fd8a927aee5a1e7",
+    "docs/releases/v0.12.0.md": "603e34d011fe3bf29915b608bc04013dd79f572e574df30a30192e66a1594191",
+    "docs/verification/019.md": "87c74359e1110d6b3cdbc621b55d01a6e0b2abf50bef7d45c4fad85c03b094d4",
+    "scripts/ci-local.sh": "055cdf6e8f08fb1f0b8e5c27030dc00627cfd75230bdc83c10721f671bd4065d"
+  },
+  "kind": "command",
+  "reqs": [
+    "REQ-SKILL-022",
+    "REQ-SKILL-023"
+  ],
+  "started_at": "2026-12-14T07:30:10.487Z",
+  "task": "019/3.1",
+  "tool_version": "0.7.3",
+  "verify": {
+    "command": "bash scripts/ci-local.sh",
+    "exit": 0,
+    "stderr_tail": "",
+    "stdout_sha256": "6bbe273727cb9a99ab37ca67ac7f5d4d36e7f77ac0a43bf6bd4fe66eb263a62d"
+  }
+}
