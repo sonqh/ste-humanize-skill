@@ -1,0 +1,25 @@
+{
+  "at": "2026-12-14T07:26:13.691Z",
+  "bundle_chars": 7841,
+  "diff": [
+    "openspec/config.yaml"
+  ],
+  "files": {
+    "openspec/config.yaml": "c546f899ff982fd6b5598e60b8049af9f6f084961b1639d0ca349c53e049c21d",
+    "scripts/openspec.sh": "8edbd81a2b165e4118ac58b7dacd600e70a81594b212c145ca0584760a3d7225"
+  },
+  "kind": "command",
+  "reqs": [
+    "REQ-SKILL-013",
+    "REQ-SKILL-014"
+  ],
+  "started_at": "2026-12-14T07:26:12.216Z",
+  "task": "020/1.2",
+  "tool_version": "0.7.3",
+  "verify": {
+    "command": "bash scripts/openspec.sh validate --all --strict && grep -q \"specctx next\" openspec/config.yaml",
+    "exit": 0,
+    "stderr_tail": "  ℹ [INFO] file: skip_specs is set in .openspec.yaml: change declares no spec-level behavior changes, zero deltas accepted",
+    "stdout_sha256": "6737ea544f3fd18596afc001ed82b1502ab2cf03abb71704326028e0d4be6479"
+  }
+}

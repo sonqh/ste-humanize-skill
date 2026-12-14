@@ -1,0 +1,28 @@
+{
+  "at": "2026-12-14T07:26:45.550Z",
+  "diff": [
+    "docs/verification/020.md"
+  ],
+  "files": {
+    "docs/verification/020.md": "d42f0089b6d2bec52e95fed2dcb8819be608cb52cc9113180b9d9ccbcfd2066d",
+    "scripts/ci-local.sh": "055cdf6e8f08fb1f0b8e5c27030dc00627cfd75230bdc83c10721f671bd4065d"
+  },
+  "kind": "command",
+  "reopens": [
+    {
+      "at": "2026-12-14T07:26:39.466Z",
+      "reason": "stale evidence: docs/verification/020.md"
+    }
+  ],
+  "reqs": [
+    "REQ-SKILL-013"
+  ],
+  "task": "020/2.1",
+  "tool_version": "0.7.3",
+  "verify": {
+    "command": "bash scripts/ci-local.sh",
+    "exit": 0,
+    "stderr_tail": "",
+    "stdout_sha256": "6bbe273727cb9a99ab37ca67ac7f5d4d36e7f77ac0a43bf6bd4fe66eb263a62d"
+  }
+}

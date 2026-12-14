@@ -1,0 +1,21 @@
+{
+  "at": "2026-12-14T07:26:05.475Z",
+  "bundle_chars": 5950,
+  "diff": [],
+  "files": {
+    "scripts/specctx.sh": "526f07fae7b608cb18faf744dceb4134b6fec43c04556f79d0c71a348aa22fae"
+  },
+  "kind": "command",
+  "reqs": [
+    "REQ-SKILL-013"
+  ],
+  "started_at": "2026-12-14T07:26:01.346Z",
+  "task": "020/1.1",
+  "tool_version": "0.7.3",
+  "verify": {
+    "command": "python3 -m unittest tests.test_engine_pin -v && test \"$(bash scripts/specctx.sh --version)\" = 0.7.3 && diff -r .claude/skills/specctx-run .agents/skills/specctx-run",
+    "exit": 0,
+    "stderr_tail": "SCN-SKILL-013-3 ... ok\ntest_one_pin (tests.test_engine_pin.EnginePinTests.test_one_pin)\nSCN-SKILL-013-1 ... ok\ntest_no_second_openspec_pin (tests.test_engine_pin.OpenSpecPinTests.test_no_second_openspec_pin)\nSCN-SKILL-014-2 ... ok\ntest_one_openspec_pin (tests.test_engine_pin.OpenSpecPinTests.test_one_openspec_pin)\nSCN-SKILL-014-1 ... ok\ntest_stock_schema (tests.test_engine_pin.OpenSpecPinTests.test_stock_schema)\nSCN-SKILL-014-3 ... ok\ntest_no_opsx_commands (tests.test_engine_pin.OpenSpecSkillTests.test_no_opsx_commands)\nSCN-SKILL-015-3 ... ok\ntest_one_copy_of_each_skill (tests.test_engine_pin.OpenSpecSkillTests.test_one_copy_of_each_skill)\nSCN-SKILL-015-2 ... ok\ntest_skills_match_pin (tests.test_engine_pin.OpenSpecSkillTests.test_skills_match_pin)\nSCN-SKILL-015-1 ... ok\n\n----------------------------------------------------------------------\nRan 9 tests in 0.018s\n\nOK",
+    "stdout_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  }
+}
