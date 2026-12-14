@@ -3,6 +3,7 @@
 ## 1. Skill text
 
 - [ ] 1.1 Apply 019/D1 to 019/D8 in `references/messages.md`. Add a test for SCN-SKILL-022-1, SCN-SKILL-022-2, and SCN-SKILL-022-3 in `tests/test_skill_contract.py`. [REQ-SKILL-022] Verify: `python3 -m unittest tests.test_skill_contract -v && python3 scripts/lint.py references/messages.md`
+- [ ] 1.2 Apply 019/D11 to 019/D13 in `references/messages.md`. Add a test for SCN-SKILL-023-1 and SCN-SKILL-023-2. [REQ-SKILL-023] Verify: `python3 -m unittest tests.test_skill_contract -v && python3 scripts/lint.py references/messages.md`
 
 ## 2. Fixture
 
@@ -10,7 +11,7 @@
 
 ## 3. Record
 
-- [ ] 3.1 Name the registers in `README.md`. Set the version to 0.12.0 in `SKILL.md` and `.claude-plugin/plugin.json`. Write `docs/verification/019.md` and `docs/releases/v0.12.0.md`. Full gate. [REQ-SKILL-022] Verify: `bash scripts/ci-local.sh`
+- [ ] 3.1 Name the voice and the registers in `README.md`. Set the version to 0.12.0 in `SKILL.md` and `.claude-plugin/plugin.json`. Write `docs/verification/019.md` and `docs/releases/v0.12.0.md`. Full gate. [REQ-SKILL-022, REQ-SKILL-023] Verify: `bash scripts/ci-local.sh`
 
 ## Workflow follow-up
 

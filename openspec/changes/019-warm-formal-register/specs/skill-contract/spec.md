@@ -21,3 +21,15 @@ Refs: REQ-SKILL-021
 #### Scenario: SCN-SKILL-022-4 Fixture for warm formal
 - **WHEN** the test scores two outputs against the fixture `write-customer-reply-warm-en`
 - **THEN** a warm formal reply passes, and a reply with "we're" and a generic thank-you fails
+
+### Requirement: REQ-SKILL-023 Voice of a support reply
+`references/messages.md` SHALL have a section `## Voice` with the voice of a support person who owns the case. The voice SHALL be the same in both registers. The section SHALL hold rules for ownership, a detail of the reader, the impact on the reader, the options, and the next step. It SHALL hold one example before and after.
+Refs: REQ-SKILL-021, REQ-SKILL-022
+
+#### Scenario: SCN-SKILL-023-1 Voice rules
+- **WHEN** the test reads `## Voice` in `references/messages.md`
+- **THEN** it contains `Own the action`, `impact`, `I understand your frustration`, `options`, and `Close the loop`
+
+#### Scenario: SCN-SKILL-023-2 Example
+- **WHEN** the test reads `## Voice` in `references/messages.md`
+- **THEN** it contains one `Before:` and one `After:`, and `Voice` comes before `Register`
