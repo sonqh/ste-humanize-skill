@@ -1,11 +1,12 @@
 # Handoff
-change: none
+change: 020-spec-ctx-0-7
 current: none
 base: 2026-11-17T00:49:59.363Z
 as_of: none
 done:
 reopened:
 open_questions:
+- Q21 plan ready for 020-spec-ctx-0-7. Approve to start the tasks? (task 020-spec-ctx-0-7, 2026-12-14)
 resolved:
 - Q11 archive 014-pre-dev-docs? (task 014-pre-dev-docs, 2026-11-16) answer: Owner approved archive of 014 on 2026-11-16.
 - Q12 plan ready for 015-review-task. Approve to start the tasks? (task 015-review-task, 2026-11-16) answer: Owner approved plan 015 on 2026-11-16.
@@ -18,5 +19,5 @@ resolved:
 - Q19 plan ready for 018-message-lint. Approve to start the tasks? (task 018-message-lint, 2026-11-17) answer: Owner approved plan 018 on 2026-11-17
 - Q20 archive 018-message-lint? (task 018-message-lint, 2026-11-17) answer: Owner approved archive of 018 on 2026-11-17
 - and 10 more in .ctx/questions.json
-next: no open task
+next: 020/1.1  Apply 020/D1. Set the pin to 0.7.3 in `scripts/specctx.sh`. Run `bash scripts/specctx.sh init --skills --force`.
 evidence: 0 task(s), 0 command, 0 manual
