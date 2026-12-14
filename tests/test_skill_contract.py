@@ -530,3 +530,61 @@ class PageGuidesTest(unittest.TestCase):
         self.assertLessEqual({"Support reply", "Notice to customers"}, names)
         with open(SKILL, encoding="utf-8") as fh:
             self.assertLess(len(fh.read().split()), 1900)
+
+    def test_message_registers(self):
+        # Covers: SCN-SKILL-022-1
+        # Covers: REQ-SKILL-022
+        sec = section("Register", MESSAGES)
+        for want in ("Plain", "Warm formal", "warm formal", "sample", "order"):
+            self.assertIn(want, sec)
+
+    def test_message_register_phrases(self):
+        # Covers: SCN-SKILL-022-2
+        # Covers: REQ-SKILL-022
+        sec = section("Register", MESSAGES)
+        for want in ("Thank you for", "Please feel free to", "We will be happy to",
+                     "eel free to contact us", "rest assured"):
+            self.assertIn(want, sec)
+
+    def test_message_contractions_by_register(self):
+        # Covers: SCN-SKILL-022-3
+        # Covers: REQ-SKILL-022
+        sec = section("English", MESSAGES)
+        for want in ("warm formal", "we are", "you'll"):
+            self.assertIn(want, sec)
+
+    def test_message_voice(self):
+        # Covers: SCN-SKILL-023-1
+        # Covers: REQ-SKILL-023
+        sec = section("Voice", MESSAGES)
+        for want in ("Own the action", "impact", "I understand your frustration",
+                     "options", "Close the loop"):
+            self.assertIn(want, sec)
+
+    def test_message_voice_example(self):
+        # Covers: SCN-SKILL-023-2
+        # Covers: REQ-SKILL-023
+        sec = section("Voice", MESSAGES)
+        self.assertEqual(sec.count("Before:"), 1)
+        self.assertEqual(sec.count("After:"), 1)
+        with open(MESSAGES, encoding="utf-8") as fh:
+            text = fh.read()
+        self.assertLess(text.index("## Voice"), text.index("## Register"))
+
+
+    def test_warm_formal_fixture(self):
+        # Covers: SCN-SKILL-022-4
+        # Covers: REQ-SKILL-022
+        import tempfile
+        fid = "write-customer-reply-warm-en"
+        good = 'Dear Mr. Tan,\n\nThank you for sending the sync logs from your test tenant on 9 December. They showed us the cause quickly.\n\nThe user sync stopped because the client secret of your identity provider app expired on 2 December. After your team rotated the secret, the sync ran without errors three times. We are confident that the configuration is now correct, and we do not expect the error to return unless the secret expires again.\n\nPlease feel free to continue configuring and testing. If the sync fails again, please attach the logs to this ticket. We will be happy to investigate further and arrange a follow-up call if you need one.\n\nBest regards,\nLinh\n'
+        bad = "Hi Mr. Tan,\n\nThank you for reaching out! We're glad to say it's fixed: the client secret expired, and after the rotation the sync works. We don't expect it to come back. Feel free to contact us if you need anything.\n"
+        codes = []
+        for text in (good, bad):
+            with tempfile.TemporaryDirectory() as d:
+                with open(os.path.join(d, fid + ".md"), "w", encoding="utf-8") as fh:
+                    fh.write(text)
+                r = subprocess.run([sys.executable, os.path.join(ROOT, "evals", "eval.py"),
+                                    "score", d, "--only", fid], capture_output=True, text=True)
+                codes.append(r.returncode)
+        self.assertEqual(codes, [0, 1])

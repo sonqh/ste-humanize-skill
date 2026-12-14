@@ -127,6 +127,9 @@ You give a page and ask if it is ready. The skill does not rewrite it. You keep 
 You give the message of a user, an internal note, or a draft. The skill writes a message for a person who may not know the technology. It works in English and in Vietnamese.
 
 - It decides if the reader is calm, confused, or upset, and sets the tone from that. The facts stay the same.
+- It writes as a support person who read the case and owns it. It names a detail of the reader and the impact on them, gives the options, and says who acts next.
+- It has two registers. Plain is the default. Warm formal is for a B2B customer or a partner. It writes full forms, a thank-you for a real action of the reader, and one closing offer of help. Your request or a sample of yours sets the register.
+- When you give the order of the points, it keeps that order.
 - A reply names the problem in one sentence when something went wrong. Then it gives the answer, then the next step with a person and a date.
 - The channel sets the length: up to 4 sentences in a chat, up to 5 paragraphs in an email.
 - It says what the reader sees and does, not how the system works. It keeps an error text or a button name exact, so the reader can find it.

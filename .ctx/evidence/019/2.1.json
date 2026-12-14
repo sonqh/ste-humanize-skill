@@ -1,0 +1,26 @@
+{
+  "at": "2026-12-14T07:30:06.374Z",
+  "bundle_chars": 6754,
+  "diff": [
+    "evals/fixtures/write-customer-reply-warm-en.json",
+    "tests/test_skill_contract.py"
+  ],
+  "files": {
+    "evals/eval.py": "3ea821d1ccc77dc81e78d081a43daa73fe8f4d708ed47a3c525c17a3a1071b05",
+    "evals/fixtures/write-customer-reply-warm-en.json": "cd28e8b47c49484b5c9d17e2b5fbb4f6cdbbf19e39ccc58f89ace4e1107f4d5d",
+    "tests/test_skill_contract.py": "3809459d50514abcf54ef55745ff40589de7c1e7d616e4f8342a725d4987a022"
+  },
+  "kind": "command",
+  "reqs": [
+    "REQ-SKILL-022"
+  ],
+  "started_at": "2026-12-14T07:29:48.396Z",
+  "task": "019/2.1",
+  "tool_version": "0.7.3",
+  "verify": {
+    "command": "python3 evals/eval.py list && python3 -m unittest tests.test_skill_contract -v",
+    "exit": 0,
+    "stderr_tail": "test_clean_archive (tests.test_skill_contract.SkillContractTests.test_clean_archive)\nSCN-SKILL-004-3 ... ok\ntest_output_format (tests.test_skill_contract.SkillContractTests.test_output_format)\nSCN-SKILL-003-1 ... ok\ntest_precedence_order (tests.test_skill_contract.SkillContractTests.test_precedence_order)\nSCN-SKILL-002-1 ... ok\ntest_readme_lints_clean (tests.test_skill_contract.SkillContractTests.test_readme_lints_clean)\nSCN-SKILL-004-2 ... ok\ntest_two_modes (tests.test_skill_contract.SkillContractTests.test_two_modes)\nSCN-SKILL-001-1 ... ok\ntest_word_cap (tests.test_skill_contract.SkillContractTests.test_word_cap)\nSCN-SKILL-004-1 ... ok\ntest_header_and_names (tests.test_skill_contract.TwoTasksTest.test_header_and_names) ... ok\ntest_limits_of_a_write (tests.test_skill_contract.TwoTasksTest.test_limits_of_a_write) ... ok\ntest_rewrite_keeps_source (tests.test_skill_contract.TwoTasksTest.test_rewrite_keeps_source) ... ok\n\n----------------------------------------------------------------------\nRan 62 tests in 0.381s\n\nOK",
+    "stdout_sha256": "da66372cf4f286cff4f519b2a7d21daab4dafebb8cee4c4afbea978509b37601"
+  }
+}

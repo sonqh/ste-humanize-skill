@@ -53,6 +53,7 @@ operations:
       - 'Close each task only with `specctx task done <id>`. Never edit a checkbox. Never run `/opsx:apply`; run the `specctx-run` skill.'
   archive:
     guidance:
-      - In this file, `openspec` means `bash scripts/openspec.sh`, the command in `[gate] openspec` of `spec-ctx.toml`. Archive with `bash scripts/openspec.sh archive <change> -y`.
+      - In this file, `openspec` means `bash scripts/openspec.sh`, the command in `[gate] openspec` of `spec-ctx.toml`.
+      - Archive with the command that `specctx next` prints, the native `specctx archive <change>`. Do not run the OpenSpec archive as well.
       - 'Run `specctx check --strict` and `openspec validate --all --strict`. Both must pass before archive.'
       - 'Run `openspec validate --all --strict` again after archive and before push.'

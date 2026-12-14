@@ -8,6 +8,48 @@ Read this file when the text is a reply or a message to a user or a customer. Ex
 - Decide the state of the reader: calm, confused, or upset. Take it from the message of the reader, then from the request. The state sets the tone. The voice and the facts stay the same.
 - An upset reader wants the problem named once and the fix next. A confused reader wants one step at a time. A calm reader wants the answer and nothing more.
 
+## Voice
+
+Write as a support person who read the case and owns it. The reader must feel that a person looked at their problem and knows what happens next. The voice is the same in both registers. The register changes the words and the forms.
+
+- Own the action. Use "I" or "we" and an active verb. "I checked your account" tells the reader who did the work. "Your account was checked" hides it.
+- Show that you read the case. Name a detail of the reader: the order, the file, the date, or the error they saw. A reply that fits any customer reads as a template.
+- Name the impact, not the feeling. "The failed export stops your report for November" shows that you understand. "I understand your frustration" only says it. Name an impact only when the message of the reader or the material gives it.
+- Be sure of the facts. Say what you know as a fact. Keep one hedge for what you do not know.
+- Match the reader. Use their formality and about their length. A short question gets a short answer. Use the name of the reader once, in the greeting.
+- Give the options. When there is more than one way forward, name each one and what it costs the reader. Tell them what they can do while they wait.
+- Do the work for the reader. Give the exact button name, the link, or the value to copy. Do not ask for data that you can find.
+- Close the loop. Say who acts next and when. When no date exists, say when you will write again.
+- In a no, stay on the side of the reader. Do not defend the product or the team. Say what the reader can do inside the limit.
+
+Before:
+
+> Thank you for reaching out! We understand your frustration. Unfortunately, the export failed due to a timeout on our side. Our team is working on it and it will be fixed soon. Feel free to contact us if you have any other questions.
+
+After:
+
+> Hi Maria, the export of your 72,000 rows stops because one export cannot take that many. You can get your data today: on the Export page, set the date filter to one month and export each month. We expect a fix in the release of 21 November. I'll write to you when it is live.
+
+## Register
+
+The register sets the words and the forms of a message. It does not change the facts or the voice. A message has one of two registers.
+
+- **Plain.** The default. The rules of this file apply as they are.
+- **Warm formal.** For a reply to a B2B customer or a partner, when the user asks for a formal, softer, or warmer tone.
+
+Take the register from a sample of the user first, then from the request. With neither, use plain. A sample also sets the word choice, as `references/human.md` says.
+
+In warm formal:
+
+- One opening sentence of thanks is allowed when it names a real action of the reader: "Thank you for sending the logs on 9 December." The answer comes in the next sentence. A thank-you that names no action stays banned in both registers, such as "Thank you for contacting us" or "Thank you for your patience".
+- "Please feel free to" is allowed with an action of the reader: "Please feel free to continue configuring and testing." "Feel free to contact us" stays banned, because it gives the reader nothing to do.
+- One closing offer of help is allowed: "We will be happy to investigate further." The offer adds no date and no promise that the material does not give. Offer a call only when the material or the user offers one.
+- Use "please" for a request. Use "kindly" only when the sample of the user uses it. Many readers in the US and the UK hear it as stiff.
+- Write full forms: "we are", "it is", "you will". See `## English`.
+- These phrases stay banned in both registers: "unfortunately", "please note", "rest assured", and "we apologize for any inconvenience". So do "we value your feedback", "hope this helps", and "don't hesitate".
+
+When the user gives the order of the points, follow it, also when the answer comes later. The user knows the reader. The order of a reply below applies when the user gives none.
+
 ## Order of a reply
 
 1. When something went wrong, or the reader is upset, write one sentence that names the problem. Write no more than one.
@@ -58,7 +100,7 @@ A message adds no promise, date, refund, price, or plan that the material does n
 
 ## English
 
-- Use a positive contraction such as "you'll", "we're", or "it's". It sounds like a person.
+- In plain, use a positive contraction such as "you'll", "we're", or "it's". It sounds like a person. In warm formal, write the full form: "we are", "it is", "you will".
 - Do not use a negative contraction such as "can't", "don't", or "won't". Write "cannot", "do not", "will not". A reader can miss the "not" in a contraction. Documents keep no contractions at all.
 - Do not use these phrases. Each one says nothing or delays the point:
   - "unfortunately", "please note"

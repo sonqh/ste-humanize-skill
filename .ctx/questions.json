@@ -211,10 +211,46 @@
   },
   {
     "n": 21,
-    "asked_at": "2026-12-14T07:19:04.145Z",
+    "asked_at": "2026-12-14T07:22:58.581Z",
+    "task": "020-spec-ctx-0-7",
+    "text": "plan ready for 020-spec-ctx-0-7. Approve to start the tasks?",
+    "status": "resolved",
+    "stage": "plan",
+    "verdict": "approved",
+    "answer": "Owner approved plan 020 on 2026-12-14",
+    "resolved_at": "2026-12-14T07:25:56.720Z"
+  },
+  {
+    "n": 22,
+    "asked_at": "2026-12-14T07:26:53.092Z",
+    "task": "020-spec-ctx-0-7",
+    "text": "archive 020-spec-ctx-0-7?",
+    "status": "resolved",
+    "stage": "archive",
+    "verdict": "approved",
+    "answer": "Owner approved archive of 020 on 2026-12-14 (finish and merge all PRs)",
+    "resolved_at": "2026-12-14T07:27:02.181Z"
+  },
+  {
+    "n": 23,
+    "asked_at": "2026-12-14T07:28:46.806Z",
     "task": "019-warm-formal-register",
     "text": "plan ready for 019-warm-formal-register. Approve to start the tasks?",
-    "status": "open",
-    "stage": "plan"
+    "status": "resolved",
+    "stage": "plan",
+    "verdict": "approved",
+    "answer": "Owner approved plan 019 on 2026-12-14",
+    "resolved_at": "2026-12-14T07:28:50.337Z"
+  },
+  {
+    "n": 24,
+    "asked_at": "2026-12-14T07:30:59.563Z",
+    "task": "019-warm-formal-register",
+    "text": "archive 019-warm-formal-register?",
+    "status": "resolved",
+    "stage": "archive",
+    "verdict": "approved",
+    "answer": "Owner approved archive of 019 on 2026-12-14 (finish and merge all PRs)",
+    "resolved_at": "2026-12-14T07:31:00.958Z"
   }
 ]

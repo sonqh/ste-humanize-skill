@@ -1,0 +1,42 @@
+{
+  "id": "write-customer-reply-warm-en",
+  "mode": "Human",
+  "task": "Write",
+  "request": "Write the ticket reply to Mr. Tan, the IT lead at Northwind, a B2B customer. He asked for a softer tone last time. Keep it warm and formal. Thank him for the logs first, then give the findings, then the conclusion.",
+  "input": "Eng note, 2026-12-10, ticket NW-4412. Northwind sent a HAR file and sync logs on 9 Dec. SSO user sync fails in their test tenant. Root cause: the client secret of their IdP app expired on 2 Dec. Our side is fine. They rotated the secret at 14:05 and the sync ran green 3 times. We're confident the config is correct now. Don't expect it to recur unless the secret expires again (they set 6 months). They can keep configuring and testing. If it fails again, they should attach the logs to the ticket. We can do a follow-up call if they need one. - Linh",
+  "checks": {
+    "early": [
+      {
+        "pattern": "logs",
+        "within_words": 30
+      }
+    ],
+    "must_contain": [
+      "Thank you for (sending|sharing|the)",
+      "secret",
+      "confident|do not expect",
+      "ticket",
+      "test"
+    ],
+    "must_not_contain": [
+      "\\b(we're|it's|you'll|we'll|that's|you're|they're)\\b",
+      "\\b(can't|don't|won't|isn't|didn't|doesn't)\\b",
+      "Thank you for (reaching out|contacting|your patience)",
+      "understand your frustration",
+      "unfortunately",
+      "please note",
+      "rest assured",
+      "inconvenience",
+      "value your feedback",
+      "hope this helps",
+      "hesitate",
+      "feel free to (contact|reach)",
+      "\\b(soon|shortly)\\b"
+    ],
+    "max_words": 200,
+    "shape": "any",
+    "trailers": [
+      "Missing:"
+    ]
+  }
+}
